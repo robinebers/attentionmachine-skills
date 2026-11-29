@@ -33,11 +33,10 @@ One job each; don't add colours. Real things keep their real colours (brown coff
 
 ### Type
 
-- **Text:** Poppins Bold for captions, the hook, page words and app text. Poppins Medium for small labels.
-- **Big:** Unbounded Bold only for the big line's word, chapter numbers and chart or count numbers.
+- Poppins for everything: Bold for words on screen, Medium for small labels.
 - **Case:** lowercase. Names, "I" and acronyms keep their capitals; comment keywords are all caps (MACHINE).
 
-Both are free on Google Fonts. Unbounded is very wide: size it to fit the space it has.
+Free on Google Fonts. When the user's brand has its own font, use that instead.
 
 ### Shapes
 
@@ -68,7 +67,7 @@ One idea at a time, built on the words.
 - **Label:** a word or two under a shape.
 - **Checklist:** a row per item, each on its word. Done: blue check. Not done: dotted ring, muted text. Didn't happen: a small red X over the ring.
 - **Differences at real size:** the big amount fills the panel, the small one is tiny beside it.
-- **Chart:** grainy bars on paper, Stone for the before, Blue for the point, values in Unbounded.
+- **Chart:** grainy bars on paper, Stone for the before, Blue for the point, values in bold.
 - **Big numbers count up** as they're said, digits in fixed-width slots.
 - **App window:** at most one per screen, a white card with the real request and the app's answer.
 
@@ -91,7 +90,7 @@ Pick by what's said. A layout starts on a hard cut and holds while its thing is 
 - **Speaker:** full screen when nothing's shown. Speaker caption.
 - **Split:** a paper panel and the speaker as recorded (never zoomed), with the pill on the seam. The panel holds one idea; a before and after with an arrow counts as one. A single screen (app, site, screenshot, photo) fills the panel edge to edge, no paper or frame, cropped to what's discussed.
 - **Page:** paper only, with a drawing. Page caption.
-- **Big line:** the line the video hangs on, once or twice, full screen on paper. A small Poppins line; one big Unbounded word (6 letters max) with the yellow highlighter past both ends; a small Poppins line with a blue underline on its last word.
+- **Big line:** the line the video hangs on, once or twice, full screen on paper. A small line; one big word (6 letters max) with the yellow highlighter past both ends; a small line with a blue underline on its last word.
 
 ### Pacing and cuts
 
@@ -127,14 +126,14 @@ Sizes are for a 1080x1920 frame; scale them with the width.
 
 The written hook, on screen from the first frame.
 
-- A Paper card with a soft shadow, about 820 wide, centred, **top**. The hook in one or two centred lines of Poppins Bold, about 52px, Ink. A real icon may sit inline at letter height.
+- A Paper card with a soft shadow, about 820 wide, centred, **top**. The hook in one or two centred lines, bold, about 52px, Ink. A real icon may sit inline at letter height.
 - The yellow highlighter draws across its key words as it lands.
 - Lowercase, except names, "I" and acronyms. No full stop after a single sentence; two sentences keep theirs; question and exclamation marks stay.
 - It stays 4 to 8 seconds: it leaves on the first cut or new graphic after 4 s, or at 8 s if neither comes. Across a cut before then it keeps its exact place. On a paper panel the card drops away, the words stay and the panel's graphic sits below them.
 
 ### Captions
 
-- Poppins Bold, about 46px, short phrases of two to five words, one line.
+- Bold, about 46px, short phrases of two to five words, one line.
 - Speaker caption: centred, **bottom**.
 - Pill: centred on the seam.
 
@@ -155,5 +154,5 @@ No text hook and no captions unless asked.
 - **Page and big line:** as vertical, centred.
 - **Screen share:** the screen recording fills the frame: no background, padding, rounded corners or shadow. The speaker floats centre right in a small upright window (about 15% of the frame width, about 36px from the edge, rounded corners) with a thick Blue border and a light shadow, never zoomed in. They move to the left only when they'd cover what's shown, and move on a cut.
 - **Zoom into the screen:** when they point at or name something on it, like a button, a price or a command. Up to 3x, in and out in about 0.5 s, soft at both ends. Hold it while they talk about it, then glide straight to the next thing.
-- **Chapter card:** a new section or step. A full page of paper over the first 2.6 s while the voice carries on: the chapter number in Blue Unbounded, the title under it in Ink Poppins Bold, lowercase, the yellow highlighter across its key words. The page sound as it comes on, the marker as the highlighter draws.
+- **Chapter card:** a new section or step. A full page of paper over the first 2.6 s while the voice carries on: the chapter number big in Blue, the title under it in Ink, bold, lowercase, the yellow highlighter across its key words. The page sound as it comes on, the marker as the highlighter draws.
 - When the speaker points, the graphic goes there.

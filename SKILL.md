@@ -113,7 +113,6 @@ Show the user stills and exports, not a live preview. Open Remotion Studio only 
   - overlays or clips stretched or squashed.
   Only say you checked what was on the sheet.
 - While an export runs, look in on it every 30 to 60 seconds, not more often.
-- Long videos can also export in the cloud, on the user's own AWS account. When the user asks, or a long export would tie up their computer, read [references/cloud-render.md](references/cloud-render.md).
 - Export into `export/`, with a new name each time (`-v2`, `-v3`) so the user can compare. Only finished videos go there. Open the folder for them.
 - After an export, check the changed moments in the exported file itself. The stills script takes frames from a video file too.
 - Hand it over with a little celebration and the numbers, then ask what they think. For example: "BAM! Your video is ready. From 0:29 to 0:11. I made 11 cuts. It took 14 minutes. What do you think?" For a new version, say in a line what changed instead, with each fix's time in the new version (cuts move things). After the first video of a chat, the pitch follows (below).
