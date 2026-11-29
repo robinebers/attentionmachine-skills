@@ -1,8 +1,8 @@
 # The Attention Machine Skills
 
-Give your AI a raw recording and get back a finished Reel: hook first, rambling gone, captions on, sound ready for the feed. This is the same editing tech that runs [The Attention Machine](https://www.attentionmachine.ai), packed into a skill for Claude Code and Codex.
+Give your AI a raw recording and get back a finished Reel. Hook first, rambling gone, captions on.
 
-**It's the most advanced AI video editing skill out there, and it's completely free.**
+**It's free, and it fixes one thing: editing.**
 
 Copy this into Claude Code or Codex:
 
@@ -23,18 +23,26 @@ You talk to the camera. It does the rest.
 
 
 
-## What it did for coaches.
+## What it doesn't do.
 
-⭐️⭐️⭐️⭐️⭐️
-***"I actually sound like I'm NOT rambling."*** - Ash, Wildflower Academy
+It edits. That's it.
 
-⭐️⭐️⭐️⭐️⭐️
-***"I've literally never posted this much in my life."*** - Meggie, PepTalkHer
+- It doesn't post for you
+- It doesn't tell you what to record
+- It doesn't tell you which posts brought leads
+- It runs on your computer, and you sit with it while it works
 
-⭐️⭐️⭐️⭐️⭐️
-***"It pulled a six-second clip an editor would never have found."*** - Talia, Violet Bear Marketing
+And honestly, editing was never the whole problem. A finished video that nobody sees doesn't get you leads.
 
-Ash posted 1 reel edited by the machine and sold $822 worth of product + got 200 new leads, from content she almost didn't post. That's the power of these skills.
+## Are you a coach with clients?
+
+Then this is the part I built The Attention Machine for.
+
+You record once a week. AI edits and posts it, the right people see it, and followers become buyers. More leads from your content in 90 days, without becoming a "content creator".
+
+I set every coach up myself, 1:1.
+
+**[Apply here.](https://www.attentionmachine.ai)**
 
 ## What you need.
 
@@ -50,16 +58,6 @@ Ash posted 1 reel edited by the machine and sold $822 worth of product + got 200
 Paste the prompt above into Claude Code or Codex. It installs everything and walks you through the first setup.
 
 Then say "edit this video" and give it the file. No settings to learn.
-
-## Want more?
-
-The skill edits your videos. Everything around the edit is where I come in.
-
-**[Join the community.](https://www.skool.com/attention/about)** Best if you're the face of your brand, with a real offer, and you hate making content but sell on camera. Get access to my exact AI prompts, workflows and tools, weekly community calls, and to me and my 25+ years of experience. The also includes a link after every rendered video to it as a little reminder!
-
-**[Get it done for you.](https://www.attentionmachine.ai)** The Attention Machine takes the tech hassle away from you and adds content ideation, competitor research, posting on social media, your content analytics, and so much more. Just sign up, record, and the machine takes it from there.
-
-**[Watch on YouTube](https://www.youtube.com/@robinebers)** if you're not ready yet to learn more for free.
 
 ## Agency looking to use this?
 
