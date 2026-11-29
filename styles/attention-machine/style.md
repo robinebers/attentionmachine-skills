@@ -1,6 +1,6 @@
 ---
 name: Attention Machine
-description: The Attention Machine's own look, and the starting point for anyone without a style. Warm grainy paper in blue, yellow and ink: a paper hook card with a yellow highlighter, a paper panel over the speaker with a blue caption pill on the seam, blue marker on what matters, and one big centred line. Less is more.
+description: "The Attention Machine's own look, and the starting point for anyone without a style. Warm grainy paper in blue, yellow and ink: a paper hook card with a yellow highlighter, a paper panel over the speaker with a blue caption pill on the seam, blue marker on what matters, and one big centred line. Less is more."
 ---
 
 # Attention Machine
